@@ -23,11 +23,25 @@ The objective is to compare econometric volatility models, evaluate their predic
 ## Data Sources
 
 | Source | Dataset |
-|---|---|
-| *[EIA](https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm)* | Henry Hub daily spot prices |
-| *A potentially unsafe link has been removed* | NYMEX natural gas futures |
-| *A potentially unsafe link has been removed* | Natural gas inventories |
-| *A potentially unsafe link has been removed* | Historical weather observations |
+## Data Sources
+
+The project uses historical natural gas market data, storage inventories, and weather observations from the following sources.
+
+| Source | Dataset | Link |
+Source	Dataset	Link
+EIA	Henry Hub daily spot prices	https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm
+CME Group	NYMEX natural gas futures	https://www.cmegroup.com/markets/energy/natural-gas/natural-gas.html
+EIA	Natural gas inventories	https://www.eia.gov/naturalgas/storage/
+NOAA	Historical weather observations	https://www.ncei.noaa.gov/cdo-web/
+### Additional Data Resources
+
+- ***A potentially unsafe link has been removed***: Programmatic access to natural gas prices, inventories, and energy statistics.
+- ***A potentially unsafe link has been removed***: Historical temperature, precipitation, and climate observations.
+- ***A potentially unsafe link has been removed***: Historical NYMEX futures settlement data (subscription may be required).
+
+**Data Period:** January 2014–December 2022, with potential extensions to more recent observations.
+
+**Note:** Historical futures data may require licensed access. All datasets will undergo cleaning, date alignment, and validation before model estimation.
 
 **Research period:** 2014–2022, with potential extensions using more recent data.
 
