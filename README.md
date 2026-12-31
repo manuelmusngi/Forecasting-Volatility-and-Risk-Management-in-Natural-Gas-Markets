@@ -205,7 +205,7 @@ Potential applications include:
 
 Charles, A., & Darné, O. (2026). *Forecasting volatility and risk management in natural gas markets.* International Economics, 187, 100714.
 
-**Paper:** *A potentially unsafe link has been removed*
+**Paper:** *[Forecasting volatility and risk management in natural gas market](https://www.sciencedirect.com/science/article/pii/S2110701726000387?via%3Dihub)*
 
 ---
 
