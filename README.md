@@ -95,6 +95,80 @@ The project uses historical natural gas market data, storage inventories, and we
 - `results/` - Forecasts and risk reports
 - `tests/` - Unit tests
 
+│
+├── README.md
+├── requirements.txt
+├── pyproject.toml
+├── .gitignore
+├── LICENSE
+│
+├── config/
+│   └── settings.yaml
+│
+├── data/
+│   ├── raw/
+│   │   ├── henry_hub_spot.csv
+│   │   ├── henry_hub_futures.csv
+│   │   ├── natural_gas_storage.csv
+│   │   └── weather.csv
+│   │
+│   ├── processed/
+│   │   ├── natural_gas_returns.csv
+│   │   ├── cleaned_returns.csv
+│   │   └── model_dataset.csv
+│   │
+│   └── external/
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_return_distributions.ipynb
+│   ├── 03_outlier_detection.ipynb
+│   ├── 04_garch_modeling.ipynb
+│   ├── 05_volatility_forecasting.ipynb
+│   ├── 06_var_expected_shortfall.ipynb
+│   ├── 07_backtesting.ipynb
+│   └── 08_stress_testing.ipynb
+│
+├── src/
+│   └── ng_volatility/
+│       ├── __init__.py
+│       ├── data_loader.py
+│       ├── preprocessing.py
+│       ├── exploratory_analysis.py
+│       ├── outlier_detection.py
+│       ├── volatility_models.py
+│       ├── forecasting.py
+│       ├── risk_metrics.py
+│       ├── backtesting.py
+│       ├── stress_testing.py
+│       └── visualization.py
+│
+├── scripts/
+│   ├── download_data.py
+│   ├── prepare_data.py
+│   ├── train_models.py
+│   ├── run_backtest.py
+│   └── generate_report.py
+│
+├── tests/
+│   ├── test_preprocessing.py
+│   ├── test_outlier_detection.py
+│   ├── test_forecasting.py
+│   └── test_risk_metrics.py
+│
+├── results/
+│   ├── forecasts/
+│   ├── risk_metrics/
+│   ├── model_comparison/
+│   └── reports/
+│
+└── figures/
+    ├── price_history.png
+    ├── return_distributions.png
+    ├── outlier_detection.png
+    ├── volatility_forecasts.png
+    ├── var_backtesting.png
+    └── expected_shortfall.png
 ## Technology Stack
 
 - **Python:** Pandas, NumPy, SciPy
