@@ -38,22 +38,6 @@ The project uses historical natural gas market data, storage inventories, and we
 | **EIA** | Natural Gas Storage Inventories | *https://www.eia.gov/naturalgas/storage/* |
 | **NOAA** | Historical Weather Observations | *https://www.ncei.noaa.gov/cdo-web/* |
 
-### Additional Data Resources
-
-- ***A potentially unsafe link has been removed***: Programmatic access to natural gas prices, inventories, and energy statistics.
-- ***A potentially unsafe link has been removed***: Historical temperature, precipitation, and climate observations.
-- ***A potentially unsafe link has been removed***: Historical NYMEX futures settlement data (subscription may be required).
-
-**Data Period:** January 2014–December 2022, with potential extensions to more recent observations.
-
-**Note:** Historical futures data may require licensed access. All datasets will undergo cleaning, date alignment, and validation before model estimation.
-
-### Additional Data Resources
-
-- ***A potentially unsafe link has been removed***: Programmatic access to natural gas prices, inventories, and energy statistics.
-- ***A potentially unsafe link has been removed***: Historical temperature, precipitation, and climate observations.
-- ***A potentially unsafe link has been removed***: Historical NYMEX futures settlement data (subscription may be required).
-
 **Data Period:** January 2014–December 2022, with potential extensions to more recent observations.
 
 **Note:** Historical futures data may require licensed access. All datasets will undergo cleaning, date alignment, and validation before model estimation.
