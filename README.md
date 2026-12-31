@@ -24,7 +24,7 @@ The objective is to compare econometric volatility models, evaluate their predic
 
 | Source | Dataset |
 |---|---|
-| *[A potentially unsafe link has been removed](https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm)* | Henry Hub daily spot prices |
+| *(https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm)* | Henry Hub daily spot prices |
 | *A potentially unsafe link has been removed* | NYMEX natural gas futures |
 | *A potentially unsafe link has been removed* | Natural gas inventories |
 | *A potentially unsafe link has been removed* | Historical weather observations |
