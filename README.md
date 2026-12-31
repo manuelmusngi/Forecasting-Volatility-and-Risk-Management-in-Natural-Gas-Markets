@@ -1,5 +1,3 @@
-# Forecasting-Volatility-and-Risk-Management-in-Natural-Gas-Markets
-
 # Forecasting Volatility and Risk Management in Natural Gas Markets
 
 **Python | Quantitative Finance | Natural Gas | GARCH | Volatility Forecasting | VaR | Expected Shortfall**
