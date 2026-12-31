@@ -22,9 +22,6 @@ The objective is to compare econometric volatility models, evaluate their predic
 
 ## Data Sources
 
-| Source | Dataset |
-## Data Sources
-
 The project uses historical natural gas market data, storage inventories, and weather observations from the following sources.
 
 ## Data Sources
