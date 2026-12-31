@@ -1,10 +1,10 @@
 # Forecasting Volatility and Risk Management in Natural Gas Markets
 
-**Python | Quantitative Finance | Natural Gas | GARCH | Volatility Forecasting | VaR | Expected Shortfall**
+**Quantitative Finance | Natural Gas | GARCH | Volatility Forecasting | VaR | Expected Shortfall**
 
 ## Overview
 
-This project develops a Python-based quantitative framework for forecasting volatility and evaluating financial risk in Henry Hub natural gas spot and futures markets.
+This project is an exercise in modeling and development of a Python-based quantitative framework for forecasting volatility and evaluating financial risk in Henry Hub natural gas spot and futures markets.
 
 Inspired by the research of **Charles and Darné (2026)**, the project investigates how extreme price movements and outlier-adjustment techniques affect volatility forecasting and risk measurement.
 
