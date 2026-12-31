@@ -1,8 +1,8 @@
-# Forecasting Volatility and Risk Management in Natural Gas Markets
+#### Forecasting Volatility and Risk Management in Natural Gas Markets
 
 **Quantitative Finance | Natural Gas | GARCH | Volatility Forecasting | VaR | Expected Shortfall**
 
-## Overview
+#### Overview
 
 This project is an exercise in modeling and development of a Python-based quantitative framework for forecasting volatility and evaluating financial risk in Henry Hub natural gas spot and futures markets.
 
@@ -10,7 +10,7 @@ Inspired by the research of **Charles and Darné (2026)**, the project investiga
 
 The objective is to compare econometric volatility models, evaluate their predictive performance, and assess downside risk under extreme market conditions.
 
-## Research Objectives
+#### Research Objectives
 
 - Analyze historical Henry Hub spot and NYMEX natural gas futures prices.
 - Identify extreme returns using statistical outlier-detection methods.
@@ -20,11 +20,11 @@ The objective is to compare econometric volatility models, evaluate their predic
 - Evaluate model performance through rolling-window forecasts and statistical backtesting.
 - Examine volatility and risk during extreme weather and market disruptions.
 
-## Data Sources
+#### Data Sources
 
 The project uses historical natural gas market data, storage inventories, and weather observations from the following sources.
 
-## Data Sources
+#### Data Sources
 
 The project uses historical natural gas market data, storage inventories, and weather observations from the following sources.
 
@@ -41,39 +41,39 @@ The project uses historical natural gas market data, storage inventories, and we
 
 **Research period:** 2014–2022, with potential extensions using more recent data.
 
-## Methodology
+#### Methodology
 
-### 1. Data Preparation
+#### 1. Data Preparation
 - Collect and clean historical market data.
 - Calculate daily logarithmic returns.
 - Analyze return distributions, volatility clustering, and extreme observations.
 
-### 2. Outlier Detection
+#### 2. Outlier Detection
 - Boudt, Peterson, and Croux (BPC) method.
 - Laurent, Lecourt, and Palm (LLP) method.
 - Compare original and adjusted returns.
 
-### 3. Volatility Forecasting
+#### 3. Volatility Forecasting
 - GARCH(1,1)
 - GJR-GARCH(1,1)
 - EGARCH(1,1)
 - Generalized Autoregressive Score (GAS)
 
-### 4. Model Evaluation
+#### 4. Model Evaluation
 - Rolling-window forecasting
 - Mean Squared Error (MSE)
 - QLIKE loss
 - Out-of-sample R²
 - Diebold-Mariano tests
 
-### 5. Risk Management
+#### 5. Risk Management
 - Value at Risk (VaR)
 - Expected Shortfall (ES)
 - Kupiec coverage test
 - Dynamic Quantile backtesting
 - Historical stress testing
 
-## Project Structure
+#### Project Structure
 
 **Data**
 - `data/raw/` - Historical market data
@@ -95,7 +95,7 @@ The project uses historical natural gas market data, storage inventories, and we
 - `results/` - Forecasts and risk reports
 - `tests/` - Unit tests
 
-│\
+ 
 ├── README.md\
 ├── requirements.txt\
 ├── pyproject.toml\
@@ -170,14 +170,14 @@ The project uses historical natural gas market data, storage inventories, and we
     ├── var_backtesting.png\
     └── expected_shortfall.png\
     
-## Technology Stack
+#### Technology Stack
 
 - **Python:** Pandas, NumPy, SciPy
 - **Econometrics:** ARCH, Statsmodels
 - **Visualization:** Matplotlib, Seaborn
 - **Development:** JupyterLab, Git, GitHub
 
-## Development Roadmap
+#### Development Roadmap
 
 - [ ] Data acquisition and preprocessing
 - [ ] Exploratory data analysis
@@ -189,7 +189,7 @@ The project uses historical natural gas market data, storage inventories, and we
 - [ ] Risk backtesting and stress testing
 - [ ] Visualization and research reporting
 
-## Expected Outcomes
+#### Expected Outcomes
 
 The project aims to demonstrate how volatility forecasting and outlier treatment influence risk estimation in natural gas markets.
 
@@ -201,7 +201,7 @@ Potential applications include:
 - Extreme-event risk assessment
 - Quantitative energy research
 
-## Research Reference
+#### Research Reference
 
 Charles, A., & Darné, O. (2026). *Forecasting volatility and risk management in natural gas markets.* International Economics, 187, 100714.
 
